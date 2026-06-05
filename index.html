@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Ordine Materiali - ZanoniApp</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<main class="container">
+			<h1>Ordine Materiali Zanoni</h1>
+
+			<section class="form-card">
+								<div class="two-up">
+									<div class="field">
+										<label for="site">Nome del cantiere</label>
+										<input id="site" placeholder="Inserisci nome del cantiere" />
+									</div>
+									<div class="field">
+										<label for="job">Commessa</label>
+										<input id="job" placeholder="Inserisci commessa" />
+									</div>
+								</div>
+
+								<label for="contactEmail">Email destinatario</label>
+								<input id="contactEmail" placeholder="es. magazzino@azienda.it" />
+
+				<h2>Lista materiali</h2>
+				<input id="catalogSearch" class="catalog-search" placeholder="Cerca nel catalogo..." />
+				<div id="materials" class="materials"></div>
+
+				<div class="actions">
+					<label for="urgency">Urgenza</label>
+					<select id="urgency">
+						<option value="normale">Normale</option>
+						<option value="urgente">Urgente</option>
+						<option value="critico">Critico</option>
+					</select>
+
+					<button id="previewBtn">Anteprima email</button>
+					<button id="send">Invia</button>
+				</div>
+
+				<h3>Anteprima</h3>
+				<pre id="preview" class="preview"></pre>
+			</section>
+		</main>
+
+		<script src="main.js"></script>
+	</body>
+</html>
